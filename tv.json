@@ -1,6 +1,6 @@
 {
- "version": "2026-11-25-v1",
- "updated": "2026-11-25",
+ "version": "2026-12-08-v1",
+ "updated": "2026-12-08",
  "site": "crossfitfortius.com",
  "seconds": 14,
  "blocks": {
@@ -394,24 +394,63 @@
    "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATYAAAE2AQMAAADRcizqAAAABlBMVEUUITr///9eqcEhAAABkklEQVR42u2aS47EIAxEreEAHImr50gcIBIT8AfSs2lpJNemWNDdaVY82VW2I+OrdQvPJZ27xJY96sW3519b9f6R7xbP/e/cw6OeZIxlX3841Ys8MnncKwI8UqoCOJ6RB47Hs5XxfM6NPLA8QjVWDiMPtH5MHtImlOMZ9SObxytSPjb6q3Qee11bNTSHHb6Y9wfwu6oaw5LWMr1zk0YeufnKZWKimFVgUwom6uSRy6MYhUhf66fbLeYrgN9t40/SUqFv5oF5f2l63ssZEEphROai30X4q6uGfvRioh5qT7+bzUMFfHVJ9Ft1+9u69hh5f3n5Sl6tkrfd8nKE95dan1tUqLdVFTcRYXwA6kHrWkX6Eg+N2Hh/+f2r019Fv0Tbi+QBiI8xdlSYv/ImFnkk96/cVVll2CNwmK+A/V03vRvUNL2MD5B+vCuRPR8kD8x8cOmHlHHMP6xwJw/Q/Nx5hJ4L/RWUx556RPuEPEA8Dv2wN+N0cR6F0489GoxJIeMD9H7J8b7ox8yQPAD1B98zx5/7BbIMYOm6C6s1AAAAAElFTkSuQmCC"
   },
   {
-   "id": "party26",
-   "type": "feature",
-   "seconds": 16,
-   "end": "2026-12-05T12:00",
-   "tag": "Members and families",
-   "eyebrow": "Saturday, December 5 · Free",
-   "title": [
-    "Holiday",
-    "Party"
-   ],
-   "body": [
-    "The party is your Saturday class. Three 90-minute classes: 6:45, 8:30, and 10:15 AM.",
-    "Each one is the 12 Days of X-Mas, solo or with a partner. Year End Awards, Secret Santa, breakfast, and an ugly sweater contest.",
-    "Friends and family train free."
-   ],
-   "fine": "Stay for 11:45, when we draw a free month. You have to be there to win.",
-   "url": "crossfitfortius.com/events",
-   "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATYAAAE2AQMAAADRcizqAAAABlBMVEUUITr///9eqcEhAAABkklEQVR42u2aS47EIAxEreEAHImr50gcIBIT8AfSs2lpJNemWNDdaVY82VW2I+OrdQvPJZ27xJY96sW3519b9f6R7xbP/e/cw6OeZIxlX3841Ys8MnncKwI8UqoCOJ6RB47Hs5XxfM6NPLA8QjVWDiMPtH5MHtImlOMZ9SObxytSPjb6q3Qee11bNTSHHb6Y9wfwu6oaw5LWMr1zk0YeufnKZWKimFVgUwom6uSRy6MYhUhf66fbLeYrgN9t40/SUqFv5oF5f2l63ssZEEphROai30X4q6uGfvRioh5qT7+bzUMFfHVJ9Ft1+9u69hh5f3n5Sl6tkrfd8nKE95dan1tUqLdVFTcRYXwA6kHrWkX6Eg+N2Hh/+f2r019Fv0Tbi+QBiI8xdlSYv/ImFnkk96/cVVll2CNwmK+A/V03vRvUNL2MD5B+vCuRPR8kD8x8cOmHlHHMP6xwJw/Q/Nx5hJ4L/RWUx556RPuEPEA8Dv2wN+N0cR6F0489GoxJIeMD9H7J8b7ox8yQPAD1B98zx5/7BbIMYOm6C6s1AAAAAElFTkSuQmCC"
+   "id": "winners26",
+   "type": "hours",
+   "seconds": 18,
+   "start": "2026-12-07",
+   "end": "2026-12-20",
+   "tag": "Congratulations",
+   "title": "2026 Year End Award Winners",
+   "bg": "awards26.jpg",
+   "days": [
+    {
+     "label": "",
+     "lines": [
+      [
+       "Leadership",
+       "Tommy D., Melissa D., Michelle K."
+      ],
+      [
+       "Performance",
+       "Tim S., Nick V., Melanie O."
+      ],
+      [
+       "Rising",
+       "Hector G., Cailey G."
+      ]
+     ]
+    },
+    {
+     "label": "",
+     "lines": [
+      [
+       "Comp",
+       "Marlee H."
+      ],
+      [
+       "Most Improved",
+       "Mackenzie M., Dawson W., Dylan P."
+      ],
+      [
+       "Master",
+       "Paige C."
+      ]
+     ]
+    },
+    {
+     "label": "",
+     "lines": [
+      [
+       "Grit Club",
+       "Alyssa G.S., 279 check-ins"
+      ],
+      [
+       "Coach of the Year",
+       "Coach Daimino"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "awards26",
