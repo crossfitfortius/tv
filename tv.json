@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08-v1",
+ "version": "2026-12-08-v2",
  "updated": "2026-12-08",
  "site": "crossfitfortius.com",
  "seconds": 14,
@@ -237,6 +237,43 @@
      }
     ],
     "note": "These three classes replace the regular Saturday classes. Finale at 11:45 AM. Friends and family train free."
+   },
+   "2026-12-24": {
+    "name": "Christmas Eve",
+    "groups": [
+     {
+      "label": "CrossFit",
+      "times": [
+       "5:00 AM",
+       "6:15 AM",
+       "7:30 AM",
+       "9:00 AM",
+       "12:00 PM"
+      ]
+     }
+    ],
+    "note": "No 3:00, 4:15, or 5:30 PM classes. No open gym. No Competitor class. No Gymnastics class."
+   },
+   "2026-12-25": {
+    "name": "Christmas Day",
+    "closed": true,
+    "note": "No classes and no open gym."
+   },
+   "2026-12-31": {
+    "name": "New Year's Eve",
+    "groups": [
+     {
+      "label": "CrossFit",
+      "times": [
+       "5:00 AM",
+       "6:15 AM",
+       "7:30 AM",
+       "9:00 AM",
+       "12:00 PM"
+      ]
+     }
+    ],
+    "note": "No 3:00, 4:15, or 5:30 PM classes. No open gym. No Competitor class. No Gymnastics class."
    }
   }
  },
@@ -245,6 +282,74 @@
    "id": "schedule",
    "type": "schedule",
    "seconds": 20
+  },
+  {
+   "id": "hol26",
+   "type": "hours",
+   "seconds": 18,
+   "end": "2026-12-31",
+   "tag": "Holiday hours",
+   "title": "Christmas and New Year's",
+   "days": [
+    {
+     "date": "2026-12-24",
+     "label": "Thursday, Dec 24",
+     "name": "Christmas Eve",
+     "lines": [
+      [
+       "CrossFit",
+       "5:00, 6:15, 7:30, and 9:00 AM, and 12:00 PM"
+      ],
+      [
+       "Afternoon",
+       "No 3:00, 4:15, or 5:30 PM classes"
+      ],
+      [
+       "Open gym and Competitor",
+       "None"
+      ],
+      [
+       "Gymnastics",
+       "No class"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "label": "Friday, Dec 25",
+     "name": "Christmas Day",
+     "lines": [
+      [
+       "Classes",
+       "No classes and no open gym"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Thursday, Dec 31",
+     "name": "New Year's Eve",
+     "lines": [
+      [
+       "CrossFit",
+       "5:00, 6:15, 7:30, and 9:00 AM, and 12:00 PM"
+      ],
+      [
+       "Afternoon",
+       "No 3:00, 4:15, or 5:30 PM classes"
+      ],
+      [
+       "Open gym and Competitor",
+       "None"
+      ],
+      [
+       "Gymnastics",
+       "No class"
+      ]
+     ]
+    }
+   ],
+   "url": "crossfitfortius.com/events"
   },
   {
    "id": "thanks26",
@@ -497,6 +602,23 @@
    "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOAQMAAABCf2vmAAAABlBMVEUUITr///9eqcEhAAABRUlEQVR42u2a0Q3DIAxErTJARmL1jMQAkVwH2xAqVZXKfZ4/UKLw9Xo6zqaiv+oSbvl/yylRqq2onoeqVPsQdVwv+Vnc8qU6zuDsYG0xpvHLnKS7SfeSwNnytaaoSRdLd7UM0oXR9adwW9IF+25od0iZvgugu6h4LswMCLqPskQmtU09u6iJbtN3fbkrE5nO5Et02757y1Y6zhZuQd+FOEMbIaErVuJoG2GC6LZ8t7cP0aFZlYcT0xkQebfq7NW6UdiX6m5BunvOUPwsM1Moi+/6UId0d0+1bB96h1aSs9J3IafaRJzaLUxkyEQ2ku8t26jCbgLXq4UfjG5CeKoB5wyappAzMtKFzsiGKaR26Qy4+e6nnkkXeTehsxNWHZ0c0YHuJpb7Yh870HeRvlvXbMa8C7ubkMd0YU52iA5zN8F/0YC3vAH2WnQWyTLnqwAAAABJRU5ErkJggg=="
   },
   {
+   "id": "standard26",
+   "type": "feature",
+   "seconds": 16,
+   "tag": "The Fortius Standard",
+   "eyebrow": "Three standards for everyone on the floor",
+   "title": [
+    "The Fortius",
+    "Standard"
+   ],
+   "body": [
+    "Check in. Every time. Class, open gym, Competitor, and gymnastics.",
+    "Train with the class. Your own workouts belong in open gym.",
+    "Leave it better than you found it. Put it back where it lives, and wipe it down."
+   ],
+   "fine": "Check in on the SugarWOD app or the iPad at the front desk. No check-in, no points."
+  },
+  {
    "id": "gear",
    "type": "feature",
    "seconds": 16,
@@ -633,6 +755,25 @@
    "fine": "No sign-up. Every member is in. Your points show up December 1.",
    "url": "crossfitfortius.com/fortiusrewards",
    "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV4AAAFeAQMAAAD35eVZAAAABlBMVEUUITr///9eqcEhAAAB7UlEQVR42u1bS47FIAxDwwE4ElfvkTgAEtM2HxK9WcxsRkZyF1Uf7QrLwXbyyvr9NQs/Rvz4KnrFn23qra9p79v8Kn+4+PH/fHxD1iKW4el58cIoYF9EEBZB5ZvQrzs/XwR7AJQIoiMouL1EHNV42YjgWQgqG+0IJIJHnYMP82SxD70FZUQEYRFMbPzpRi2KjWA2F7o2XsjeohrecuswEUwV874eESNrNULbiSC2kpGTzrF86HdjKY6+D1ZRaA5WM+72JKZQAa2KJRHEPQeTDBUtumY4B62eEkFULVoterEQJplCrad0E9BaVKm2Lbwwrziq8pZbB+wmhtVOV6CqSsMaEQTnoNRTf1JTaKafCKIjGLtLyRRaWEMEwVO1uixBq9JYSt0luglwR6/M26bQYdR8jZkMOgelrzu0dnozQuhnlCSCuJlMDLXXDC5/E5HnIHYVvSx6sdEm7xQ6oOQgdKoWZGiLoxalxNE1bh1ud0mkS6nRV+xZNXvi1mFPWURKpjXLuIkgeo9efMWIDQqVoRp+c+vA52RcfOa+7qYktw59ZrvFfM36uiZsqEUPmBd1R5+TbW8XcuvQp+49DQ0xqXUKqWROQXAFC7/c1vMcPOS/S9vCf7gJVtETtOiyaK3skI39waNmtvl/2PM+/gZlnGT8SaxwTwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "rewards-live",
+   "type": "feature",
+   "seconds": 16,
+   "end": "2026-12-31",
+   "tag": "Fortius Rewards",
+   "eyebrow": "Fortius Rewards · Live now",
+   "title": [
+    "Your points",
+    "are waiting."
+   ],
+   "body": [
+    "Every check-in earns points. Spend them on Fortius gear, coaching, and free months.",
+    "Scan to check your points. Sign in with the email on your Fortius account. No password."
+   ],
+   "fine": "No check-in, no points. Members are in automatically. Points update every Monday. Forgot to check in? Text (619) 494-3088 within 7 days.",
+   "url": "https://rewards.crossfitfortius.com",
+   "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATYAAAE2AQMAAADRcizqAAAABlBMVEUUITr///9eqcEhAAABjElEQVR42u1aSQ7DIAy0mgfwJL6eJ/EAJLcY20B7qVTJ7mE4RCHhxGhmvBF/tTrhXNC5m3QxN3lcTLWND6Xbr9If9N3Cud/OvfAoO4LzY51bQ/UGHpF49MkFfaPBD0GmKHuARxYeisJLr65NzYBHKh4MfvyHf0xnN1AEKPhHPB4HU94eiK/C8VhLCaHyJaLlcTHuL9Y/JjLd5Gv4+fED9xfLD8kCub97vDsJ7i/WzyUhJ0/NafBjbKlArxL8vDo/qkvVQGaCUoFHoF61z9BK/UOJA35E65XKUiONqu71H/6Rg0cn9XPZkvJjihb4Ea1XbKxYWfm0dy2fAI/4/Nyq7MIKK/KCH0nx7gHA0jArxOP+Yv2DDiuv3ikkraHg/kLrJdUCXLPyw97hHzn9WksKNf8gb6JDr1Lquxs83gRBvT2t/8FLtMrRH4R/5PQHHQXmVdpFfp45X7KbuvsH/DwTjzUjd1khHvxIwePcak+EwI+0+UTteuzzJQ39j9z5EqkiWqcQ8VVi/oE58/xzT4NRTpvqH0OlAAAAAElFTkSuQmCC"
   },
   {
    "id": "gymnastics",
