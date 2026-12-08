@@ -363,6 +363,13 @@
      "detail": "Classes at 6:45, 8:30, and 10:15 AM. Friends and family train free."
     },
     {
+     "end": "2026-12-14",
+     "top": "Mon",
+     "main": "Dec 14",
+     "title": "Fortius Secret Santa",
+     "detail": "Sign up by 11 PM. Gifts go under the tree December 15 to 19."
+    },
+    {
      "end": "2027-03-08",
      "top": "2027",
      "main": "Feb 18",
@@ -473,18 +480,19 @@
   {
    "id": "santa26",
    "type": "feature",
-   "end": "2026-12-02",
+   "seconds": 16,
+   "end": "2026-12-14",
    "tag": "Secret Santa",
-   "eyebrow": "Sign up by Wednesday, December 2",
+   "eyebrow": "Sign up by Monday, December 14",
    "title": [
     "Fortius",
     "Secret Santa"
    ],
    "body": [
-    "Sign up, get matched with another member, and give one gift, up to $25.",
-    "Bring your gift to your Saturday class on December 5. Pick yours up from under the tree at the Holiday Party."
+    "We pushed Secret Santa back so more of you can get in.",
+    "Matches go out by email Tuesday, December 15. Bring a wrapped gift, up to $25, with your match's name on it, to any class that week and put it under the tree."
    ],
-   "fine": "Matches go out by email Thursday, December 3.",
+   "fine": "Last pickup Saturday, December 19.",
    "url": "https://tally.so/r/RWo5yl",
    "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQ4AAAEOAQMAAABCf2vmAAAABlBMVEUUITr///9eqcEhAAABRUlEQVR42u2a0Q3DIAxErTJARmL1jMQAkVwH2xAqVZXKfZ4/UKLw9Xo6zqaiv+oSbvl/yylRqq2onoeqVPsQdVwv+Vnc8qU6zuDsYG0xpvHLnKS7SfeSwNnytaaoSRdLd7UM0oXR9adwW9IF+25od0iZvgugu6h4LswMCLqPskQmtU09u6iJbtN3fbkrE5nO5Et02757y1Y6zhZuQd+FOEMbIaErVuJoG2GC6LZ8t7cP0aFZlYcT0xkQebfq7NW6UdiX6m5BunvOUPwsM1Moi+/6UId0d0+1bB96h1aSs9J3IafaRJzaLUxkyEQ2ku8t26jCbgLXq4UfjG5CeKoB5wyappAzMtKFzsiGKaR26Qy4+e6nnkkXeTehsxNWHZ0c0YHuJpb7Yh870HeRvlvXbMa8C7ubkMd0YU52iA5zN8F/0YC3vAH2WnQWyTLnqwAAAABJRU5ErkJggg=="
   },
